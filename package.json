@@ -1,0 +1,52 @@
+{
+  "name": "medical-platform",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:web": "turbo run dev --filter=web",
+    "dev:api": "turbo run dev --filter=api",
+    "db:up": "docker-compose up -d postgres",
+    "db:down": "docker-compose down",
+    "db:generate": "turbo run prisma:generate",
+    "db:migrate": "turbo run prisma:migrate",
+    "db:studio": "turbo run prisma:studio",
+    "db:reset": "turbo run prisma:reset",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:debug": "nest start --debug --watch",
+    "start:prod": "node dist/main",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio",
+    "prisma:reset": "prisma migrate reset"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "prettier": "^3.7.4",
+    "turbo": "^2.9.6",
+    "typescript": "5.9.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "npm@11.5.2",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "dependencies": {
+    "@nestjs/axios": "^4.0.1",
+    "@nestjs/config": "^4.0.4",
+    "@prisma/client": "^6.19.3",
+    "axios": "^1.15.0",
+    "bcryptjs": "^3.0.3",
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.8.0",
+    "next": "^15.3.1",
+    "prisma": "^6.19.3",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}
