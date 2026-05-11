@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+    Frequent       0.95      0.95      0.95    107223
+      Medium       0.92      0.92      0.92     72133
+        Rare       0.91      0.78      0.84     10291
+
+    accuracy                           0.93    189647
+   macro avg       0.93      0.89      0.90    189647
+weighted avg       0.93      0.93      0.93    189647

@@ -1,0 +1,120 @@
+                                              precision    recall  f1-score   support
+
+                           actinic keratosis       0.86      0.78      0.82       808
+                         acute bronchiolitis       0.96      0.92      0.94      1204
+                            acute bronchitis       0.98      0.67      0.80      1213
+                          acute bronchospasm       0.71      0.78      0.75       812
+                         acute kidney injury       0.97      0.98      0.97       808
+                          acute pancreatitis       0.99      0.87      0.92      1207
+                             acute sinusitis       0.79      0.98      0.87       828
+                       acute stress reaction       0.92      0.93      0.93       799
+                                     allergy       0.95      0.99      0.97       803
+                                      angina       0.98      0.94      0.96       826
+                                     anxiety       0.99      0.91      0.95      1198
+                                appendicitis       0.87      0.91      0.89       808
+                        arthritis of the hip       0.99      0.96      0.97      1210
+                                      asthma       0.80      0.88      0.84       814
+          benign prostatic hyperplasia (bph)       0.99      1.00      0.99      1206
+                                 blepharitis       0.79      0.95      0.87       802
+                           brachial neuritis       0.92      0.92      0.92       824
+                                    bursitis       0.98      0.99      0.98      1208
+                      carpal tunnel syndrome       0.91      0.99      0.95       819
+                               cholecystitis       0.98      0.74      0.85      1204
+                           chronic back pain       0.96      0.98      0.97       805
+                        chronic constipation       0.93      0.95      0.94       827
+chronic obstructive pulmonary disease (copd)       0.65      0.84      0.73       812
+                                 common cold       0.89      0.92      0.90       813
+              complex regional pain syndrome       0.94      0.88      0.91      1217
+                                  concussion       0.99      1.00      0.99      1191
+                              conjunctivitis       0.96      0.96      0.96       825
+               conjunctivitis due to allergy       0.98      0.93      0.95      1215
+                          contact dermatitis       0.82      0.89      0.85       823
+                            cornea infection       0.94      0.81      0.87       816
+                                       croup       0.82      0.92      0.87       807
+                                    cystitis       0.97      0.74      0.84      1219
+                   degenerative disc disease       0.63      0.84      0.72       810
+                               dental caries       0.99      0.97      0.98      1185
+                                  depression       0.85      0.87      0.86       830
+                    developmental disability       0.96      1.00      0.98       825
+                                 diaper rash       0.98      0.99      0.99       809
+                              diverticulitis       0.93      0.88      0.91      1214
+                               drug reaction       0.97      0.98      0.98       811
+                    dry eye of unknown cause       0.86      0.89      0.88       787
+                             ear drum damage       0.92      0.99      0.95       819
+                                      eczema       0.95      0.79      0.86      1207
+                                 esophagitis       0.97      0.95      0.96      1215
+  eustachian tube dysfunction (ear disorder)       0.97      0.99      0.98       810
+                         fracture of the rib       0.97      1.00      0.98       791
+                fungal infection of the hair       0.96      0.78      0.86      1212
+                                   gallstone       0.67      0.93      0.78       812
+                 gastrointestinal hemorrhage       0.98      0.96      0.97      1214
+                                        gout       0.97      0.98      0.97      1211
+                                 gum disease       0.95      0.99      0.97       803
+                                heart attack       0.96      0.97      0.97       810
+                               heart failure       0.94      0.97      0.95       813
+                                 hemorrhoids       0.89      0.98      0.94       818
+                              herniated disk       0.65      0.93      0.77       828
+                               hiatal hernia       0.90      0.99      0.94       815
+                      hyperemesis gravidarum       0.94      0.97      0.96       815
+                  hypertensive heart disease       0.97      0.97      0.97       804
+                                hypoglycemia       0.99      0.99      0.99      1215
+           idiopathic excessive menstruation       0.90      0.94      0.92       832
+        idiopathic irregular menstrual cycle       0.89      0.95      0.92       815
+             idiopathic painful menstruation       0.91      0.91      0.91       805
+                  infectious gastroenteritis       0.77      0.80      0.78      1212
+                           injury to the arm       0.98      0.97      0.98      1209
+                           injury to the leg       0.97      0.99      0.98      1206
+                         injury to the trunk       0.92      0.99      0.95       803
+                      ischemic heart disease       0.97      0.99      0.98       797
+                                kidney stone       0.70      0.73      0.72       792
+                               liver disease       0.96      0.99      0.97      1209
+                        macular degeneration       0.94      0.91      0.92       817
+                             marijuana abuse       0.96      0.76      0.85      1210
+                          multiple sclerosis       0.95      0.99      0.97       825
+                                    neurosis       0.92      0.97      0.94       801
+               noninfectious gastroenteritis       0.82      0.70      0.75      1206
+                               nose disorder       0.98      0.87      0.93      1218
+               obstructive sleep apnea (osa)       0.98      1.00      0.99      1196
+                              osteoarthritis       0.96      0.99      0.97       796
+              otitis externa (swimmer's ear)       0.95      0.96      0.95       808
+                                otitis media       0.90      0.91      0.90       807
+                     pain after an operation       0.95      0.93      0.94       806
+                              panic disorder       0.89      0.98      0.94       810
+                 pelvic inflammatory disease       0.91      0.93      0.92       804
+                   peripheral nerve disorder       0.96      0.92      0.94      1215
+                        personality disorder       0.65      0.78      0.71       816
+                                   pneumonia       0.97      0.71      0.82      1212
+                    problem during pregnancy       0.90      0.96      0.93       820
+                                   psoriasis       0.77      0.88      0.82       825
+                          psychotic disorder       0.75      0.76      0.75       802
+                          pulmonary embolism       0.98      0.96      0.97       791
+                              pyelonephritis       0.74      0.72      0.73       803
+                     pyogenic skin infection       0.96      0.99      0.98       834
+                             rectal disorder       0.93      0.92      0.93       808
+                               schizophrenia       0.74      0.71      0.73       811
+              seasonal allergies (hay fever)       0.93      0.98      0.95       816
+                              sebaceous cyst       0.92      0.99      0.95       821
+                       seborrheic dermatitis       0.90      0.93      0.92       800
+                        seborrheic keratosis       0.63      0.66      0.64       782
+                                      sepsis       0.91      0.99      0.95       824
+                          sickle cell crisis       0.94      0.96      0.95       808
+                           sinus bradycardia       0.91      1.00      0.95       814
+                  skin pigmentation disorder       0.60      0.65      0.63       805
+                                  skin polyp       0.62      0.66      0.64       807
+                smoking or tobacco addiction       0.99      0.99      0.99       792
+                             spinal stenosis       0.98      0.69      0.81      1207
+                                 spondylosis       0.94      0.74      0.83      1216
+                        spontaneous abortion       0.95      0.80      0.87      1212
+                            sprain or strain       0.97      0.94      0.95      1212
+                                strep throat       1.00      0.93      0.96      1210
+                                        stye       0.97      0.97      0.97       832
+          temporary or benign blood in urine       0.73      0.93      0.82       803
+                        threatened pregnancy       0.76      0.94      0.84       818
+                     urinary tract infection       0.79      0.89      0.84       815
+                                vaginal cyst       0.91      0.81      0.86      1215
+                                   vaginitis       0.92      0.99      0.95       821
+                                  vulvodynia       0.99      0.87      0.93      1218
+
+                                    accuracy                           0.90    107223
+                                   macro avg       0.90      0.91      0.90    107223
+                                weighted avg       0.91      0.90      0.90    107223

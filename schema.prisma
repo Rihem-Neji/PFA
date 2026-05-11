@@ -1,0 +1,116 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String         @id @default(cuid())
+  email         String         @unique
+  password      String
+  name          String
+  phone         String?
+  role          Role           @default(PATIENT)
+  isActive      Boolean        @default(true)
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+
+  // Relations
+  patientProfile PatientProfile?
+  questionnaires Questionnaire[]
+  createdById String?
+  createdBy      User?          @relation("CreatedUsers", fields: [createdById], references: [id])
+  createdUsers   User[]         @relation("CreatedUsers")
+  patientReports MedicalReport[] @relation("PatientReports")
+  doctorReports  MedicalReport[] @relation("DoctorReports")
+  notifications  Notification[]
+
+  @@map("users")
+}
+
+model PatientProfile {
+  id              String   @id @default(cuid())
+  userId          String   @unique
+  dateOfBirth     DateTime?
+  gender          String?
+  address         String?
+  bloodType       String?
+  allergies       String?
+  chronicDiseases String?
+  notes           String?
+
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("patient_profiles")
+}
+
+model Questionnaire {
+  id               String         @id @default(cuid())
+  userId           String
+  zone             String
+  subZone          String?
+  symptoms         Json
+  vector           Json
+  predictedGroup   String
+  topDiseases      Json
+  reportUrl        String?
+  createdAt        DateTime       @default(now())
+
+  user             User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  medicalReport    MedicalReport?
+
+  @@map("questionnaires")
+}
+
+model MedicalReport {
+  id              String       @id @default(cuid())
+  questionnaireId String       @unique
+  patientId       String
+  doctorId        String?
+  status          ReportStatus @default(PENDING)
+  diseasesReview      Json?
+  doctorNotes         String?
+  confirmedSpecialist String?
+  doctorSignature     String?
+  confirmedAt         DateTime?
+  createdAt       DateTime     @default(now())
+  updatedAt       DateTime     @updatedAt
+
+  questionnaire Questionnaire  @relation(fields: [questionnaireId], references: [id], onDelete: Cascade)
+  patient       User           @relation("PatientReports",  fields: [patientId],  references: [id])
+  doctor        User?          @relation("DoctorReports",   fields: [doctorId],   references: [id])
+  notifications Notification[]
+
+  @@map("medical_reports")
+}
+
+model Notification {
+  id        String        @id @default(cuid())
+  userId    String
+  type      String
+  title     String
+  message   String
+  reportId  String?
+  isRead    Boolean       @default(false)
+  createdAt DateTime      @default(now())
+
+  user   User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  report MedicalReport? @relation(fields: [reportId], references: [id], onDelete: SetNull)
+
+  @@map("notifications")
+}
+
+enum Role {
+  PATIENT
+  DOCTOR
+  SECRETARY
+  ADMIN
+}
+
+enum ReportStatus {
+  PENDING
+  REVIEWED
+}
